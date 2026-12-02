@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f6">
+  <title>A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="intro" id="intro" aria-label="Birthday greeting">
+      <p class="eyebrow">A little something just for you</p>
+      <button class="heart-button" id="openBtn" aria-label="Open your birthday surprise">
+        <span class="heart">♥</span>
+      </button>
+      <p class="hint">Click the heart to open</p>
+      <span class="tiny-date">MADE WITH LOVE</span>
+    </section>
+
+    <section class="message" id="message" aria-live="polite">
+      <p class="eyebrow light">Today is all about you...</p>
+      <h1>Happy Birthday<br><span>My Love</span></h1>
+      <div class="gold-line"></div>
+      <p class="message-copy">May your day be filled with love, laughter<br>and all the little things that make you smile.</p>
+      <button class="continue-btn" id="continueBtn">A little more magic <span>→</span></button>
+    </section>
+
+    <section class="final-scene" id="finalScene">
+      <div class="tree-wrap">
+        <div class="trunk"></div>
+        <div class="branch branch-a"></div><div class="branch branch-b"></div>
+        <div class="branch branch-c"></div><div class="branch branch-d"></div>
+        <div class="balloon-canopy" id="balloonCanopy"></div>
+        <div class="falling-hearts" id="fallingHearts"></div>
+      </div>
+      <div class="final-copy">
+        <p class="script-small">Forever &amp; always</p>
+        <h2>Happy Birthday</h2>
+        <p class="wish">You make every day brighter. Here's to another year of beautiful memories together.</p>
+        <button class="replay-btn" id="replayBtn">Replay the surprise ↻</button>
+      </div>
+    </section>
+    <div class="signature">A SURPRISE MADE WITH ♥</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
